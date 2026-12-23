@@ -5544,10 +5544,10 @@ gatsby-parcel-config@1.16.0:
     "@parcel/transformer-js" "2.8.3"
     "@parcel/transformer-json" "2.8.3"
 
-gatsby-plugin-google-analytics@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-google-analytics/-/gatsby-plugin-google-analytics-5.16.0.tgz#47d780c4f75be3a30233b10b24a71d1120f70175"
-  integrity sha512-S+RCYDWgwJiKmr6hzjohyeNpAY/ryKW2R4DIoH/TGM03eJdMW5kstQdKHIUOOTc/PJQU3sRRL42YEu0KTZqWSg==
+gatsby-plugin-google-analytics@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-google-analytics/-/gatsby-plugin-google-analytics-5.16.1.tgz#813cfb56a54bd54143d84bb28d15e086112cea5f"
+  integrity sha512-grGubLlaIupnyvgAHVHH9nSF9Lanpb77rKTrFHj4pr+n8P+vxgekpe0HkgJQJ3pdRck9XVMhY8FGSAFFeHPITw==
   dependencies:
     "@babel/runtime" "^7.20.13"
     minimatch "^3.1.2"
