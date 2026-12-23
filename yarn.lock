@@ -5553,10 +5553,10 @@ gatsby-plugin-google-analytics@^5.16.0:
     minimatch "^3.1.2"
     web-vitals "^1.1.2"
 
-gatsby-plugin-lodash@^6.16.0:
-  version "6.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-lodash/-/gatsby-plugin-lodash-6.16.0.tgz#cd05f6bc5185719a9f09144f562670e70696fe60"
-  integrity sha512-TYt9CTTbhsUSqJJsX5HA+9WzXB5E1PLdS0iOzURY3pX8FaNFE+JqixOc8JFxCNgqnPVkkOTvMa64Pu425JVYKg==
+gatsby-plugin-lodash@^6.16.1:
+  version "6.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-lodash/-/gatsby-plugin-lodash-6.16.1.tgz#d0446a10613e3395d5042635e4e649395df1b4b3"
+  integrity sha512-PukiGzswIH0z38MyQ2oLCXT1K6rdDmFCqahPR7YO4tNKFWwuB68Z1DDJV08tYn/Q9+kmQDbOBzmhooGIvNB5sg==
   dependencies:
     "@babel/runtime" "^7.20.13"
     "@sigmacomputing/babel-plugin-lodash" "^3.3.5"
